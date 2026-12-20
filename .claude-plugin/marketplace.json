@@ -9806,6 +9806,31 @@
         "path": "plugins/local-business-leads",
         "sha": "3670493ea5360c65ccd4172709b60564a516800b"
       }
+    },
+    {
+      "name": "kyb-knowledge-search",
+      "description": "Search runbooks and decisions in a KYB MCP server you have connected to Claude Code.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Alexander Panasenko",
+        "url": "https://prod.codes/about/"
+      },
+      "homepage": "https://kybmemory.com",
+      "repository": "https://github.com/alex09x/kyb",
+      "license": "MIT",
+      "keywords": [
+        "kyb",
+        "knowledge-base",
+        "search",
+        "runbooks"
+      ],
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alex09x/kyb.git",
+        "path": "plugins/claude/kyb-knowledge-search",
+        "sha": "3fc4f14ed0244a54614ab4db6ef5844c42a6d553"
+      }
     }
   ]
 }
